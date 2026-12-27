@@ -35,7 +35,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 |T22|Pola desain 1: [nama]|[PIC]|[status]|||
 |T23|Pola desain 2: [nama]|[PIC]|[status]|||
 |T24|Pola desain 3: [nama]|[PIC]|[status]|||
-|T25|4+1 view dan pemetaan cloud|[PIC]|[status]|||
+|T25|4+1 view dan pemetaan cloud|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/ac764d1778a23c3628017c4b70f12a8f4bd5203a/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T25.md||
 |T26|Evaluasi ATAM dan ADR|[PIC]|[status]|||
 |T27|Matriks pelacakan driver|[PIC]|[status]|||
 |T28|Pengujian aktual skenario QA|[PIC]|[status]|||

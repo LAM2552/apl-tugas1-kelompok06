@@ -14,7 +14,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 | T04    | Skenario atribut kualitas   | Ahmad Andira Alam | Selesai    |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T04.md                    |                            |
 | T05    | Utility tree dan prioritas  | Ahmad Andira Alam | Selesai    |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T05.md                    |                            |
 | T06    | Kendala, concern, driver    | Ahmad Andira Alam | Selesai    |   https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T06.md                  |                            |
-| T07    | Iterasi ADD 1               | [PIC]             | [status]   |                      |                            |
+| T07    | Iterasi ADD 1               | Rafsyanjani Effendy            | Selesai   |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/c4821515090c37fac9d451cbc5855318c5913cb0/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T07.md                    |                            |
 | T08    | Iterasi ADD 2               | [PIC]             | [status]   |                      |                            |
 | T09    | Iterasi ADD 3               | [PIC]             | [status]   |                      |                            |
 | T10    | Diagram konteks             | Ahmad Andira Alam | Selesai    | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T10.md                     |                            |

@@ -30,7 +30,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 |T17|Package diagram|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/f2c830c7a194a64e8fe9525a158be8b0018dc316/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T17.md||
 |T18|Deployment diagram|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/b3a2ccbb8f4a2e91cf6a519e843b648411542595/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T18.md||
 |T19|Blueprint arsitektur|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/463cdfc1062426e6c795a87e2c2e369cb2beba05/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T19.md||
-|T20|Gaya arsitektur terpilih|[PIC]|[status]|||
+|T20|Gaya arsitektur terpilih|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/7513c7d85787c545aaad0f547a1b6ee5a781bf83/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T20.md||
 |T21|Pola arsitektur terpilih|[PIC]|[status]|||
 |T22|Pola desain 1: [nama]|[PIC]|[status]|||
 |T23|Pola desain 2: [nama]|[PIC]|[status]|||

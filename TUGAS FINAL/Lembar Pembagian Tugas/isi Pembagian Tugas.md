@@ -8,17 +8,17 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 
 | **ID** | **Item / topik**            | **PIC**           | **Status** | **Bukti / keluaran** | **Alasan / tindak lanjut** |
 | ------ | --------------------------- | ----------------- | ---------- | -------------------- | -------------------------- |
-| T01    | Konteks dan stakeholder     | Ahmad Andira Alam | Selesai    |                      |                            |
-| T02    | Bukti observasi / wawancara | Ahmad Andira Alam | Selesai    |                      |                            |
-| T03    | Kebutuhan fungsional        | Ahmad Andira Alam | Selesai    |                      |                            |
-| T04    | Skenario atribut kualitas   | Ahmad Andira Alam | Selesai    |                      |                            |
-| T05    | Utility tree dan prioritas  | Ahmad Andira Alam | Selesai    |                      |                            |
-| T06    | Kendala, concern, driver    | Ahmad Andira Alam | Selesai    |                      |                            |
+| T01    | Konteks dan stakeholder     | Ahmad Andira Alam | Selesai    | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T01.md                     |                            |
+| T02    | Bukti observasi / wawancara | Ahmad Andira Alam | Selesai    | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T02.md                     |                            |
+| T03    | Kebutuhan fungsional        | Ahmad Andira Alam | Selesai    | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T03.md                     |                            |
+| T04    | Skenario atribut kualitas   | Ahmad Andira Alam | Selesai    |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T04.md                    |                            |
+| T05    | Utility tree dan prioritas  | Ahmad Andira Alam | Selesai    |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T05.md                    |                            |
+| T06    | Kendala, concern, driver    | Ahmad Andira Alam | Selesai    |   https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T06.md                  |                            |
 | T07    | Iterasi ADD 1               | [PIC]             | [status]   |                      |                            |
 | T08    | Iterasi ADD 2               | [PIC]             | [status]   |                      |                            |
 | T09    | Iterasi ADD 3               | [PIC]             | [status]   |                      |                            |
-| T10    | Diagram konteks             | Ahmad Andira Alam | Selesai    |                      |                            |
-| T11    | Use case diagram            | Ahmad Andira Alam | Selesai    |                      |                            |
+| T10    | Diagram konteks             | Ahmad Andira Alam | Selesai    | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T10.md                     |                            |
+| T11    | Use case diagram            | Ahmad Andira Alam | Selesai    |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T11.md                    |                            |
 | T12    | Class diagram               | [PIC]             | [status]   |                      |                            |
 | T13    | Sequence diagram            | [PIC]             | [status]   |                      |                            |
 | T14    | Activity diagram            | [PIC]             | [status]   |                      |                            |

@@ -1,1 +1,43 @@
-paste sini sebentar
+# Matriks pekerjaan kelompok
+
+Tanggal pembaruan: [dd/mm/yyyy]  |  Verifikator: [nama/stambuk koordinator]
+
+PIC: nama/stambuk atau kode A1–A6 sesuai urutan cover. Sesuaikan item dengan proyek; tambah baris bila diperlukan. Pilih satu status per item.
+
+Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum tuntas, masih dapat dilanjutkan; **Gagal** = target tidak tercapai pada batas waktu atau tidak dapat diteruskan.
+
+| **ID** | **Item / topik**            | **PIC**           | **Status** | **Bukti / keluaran** | **Alasan / tindak lanjut** |
+| ------ | --------------------------- | ----------------- | ---------- | -------------------- | -------------------------- |
+| T01    | Konteks dan stakeholder     | Ahmad Andira Alam | Selesai    |                      |                            |
+| T02    | Bukti observasi / wawancara | Ahmad Andira Alam | Selesai    |                      |                            |
+| T03    | Kebutuhan fungsional        | Ahmad Andira Alam | Selesai    |                      |                            |
+| T04    | Skenario atribut kualitas   | Ahmad Andira Alam | Selesai    |                      |                            |
+| T05    | Utility tree dan prioritas  | Ahmad Andira Alam | Selesai    |                      |                            |
+| T06    | Kendala, concern, driver    | Ahmad Andira Alam | Selesai    |                      |                            |
+| T07    | Iterasi ADD 1               | [PIC]             | [status]   |                      |                            |
+| T08    | Iterasi ADD 2               | [PIC]             | [status]   |                      |                            |
+| T09    | Iterasi ADD 3               | [PIC]             | [status]   |                      |                            |
+| T10    | Diagram konteks             | Ahmad Andira Alam | Selesai    |                      |                            |
+| T11    | Use case diagram            | Ahmad Andira Alam | Selesai    |                      |                            |
+| T12    | Class diagram               | [PIC]             | [status]   |                      |                            |
+| T13    | Sequence diagram            | [PIC]             | [status]   |                      |                            |
+| T14    | Activity diagram            | [PIC]             | [status]   |                      |                            |
+| T15    | State machine diagram       | [PIC]             | [status]   |                      |                            |
+
+|**ID**|**Item / topik**|**PIC**|**Status**|**Bukti / keluaran**|**Alasan / tindak lanjut**|
+|---|---|---|---|---|---|
+|T16|Component diagram|[PIC]|[status]|||
+|T17|Package diagram|[PIC]|[status]|||
+|T18|Deployment diagram|[PIC]|[status]|||
+|T19|Blueprint arsitektur|[PIC]|[status]|||
+|T20|Gaya arsitektur terpilih|[PIC]|[status]|||
+|T21|Pola arsitektur terpilih|[PIC]|[status]|||
+|T22|Pola desain 1: [nama]|[PIC]|[status]|||
+|T23|Pola desain 2: [nama]|[PIC]|[status]|||
+|T24|Pola desain 3: [nama]|[PIC]|[status]|||
+|T25|4+1 view dan pemetaan cloud|[PIC]|[status]|||
+|T26|Evaluasi ATAM dan ADR|[PIC]|[status]|||
+|T27|Matriks pelacakan driver|[PIC]|[status]|||
+|T28|Pengujian aktual skenario QA|[PIC]|[status]|||
+|T29|Repository dan bukti kontribusi|[PIC]|[status]|||
+|T30|Kesimpulan, referensi, finalisasi|[PIC]|[status]|||

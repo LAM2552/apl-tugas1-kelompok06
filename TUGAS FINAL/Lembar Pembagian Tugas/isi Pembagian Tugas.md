@@ -26,7 +26,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 
 |**ID**|**Item / topik**|**PIC**|**Status**|**Bukti / keluaran**|**Alasan / tindak lanjut**|
 |---|---|---|---|---|---|
-|T16|Component diagram|[PIC]|[status]|||
+|T16|Component diagram|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/b6340451a79c86aacd01597418c01a4252afeb90/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T16.md||
 |T17|Package diagram|[PIC]|[status]|||
 |T18|Deployment diagram|[PIC]|[status]|||
 |T19|Blueprint arsitektur|[PIC]|[status]|||

@@ -19,7 +19,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 | T09    | Iterasi ADD 3               | [PIC]             | [status]   |                      |                            |
 | T10    | Diagram konteks             | Ahmad Andira Alam | Selesai    | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T10.md                     |                            |
 | T11    | Use case diagram            | Ahmad Andira Alam | Selesai    |  https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T11.md                    |                            |
-| T12    | Class diagram               | [PIC]             | [status]   |                      |                            |
+| T12    | Class diagram               | Amar Farid A Toloa |   Selesai   | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/eafeef70435b0b4081a2b5ffdf680cc6055b4e4f/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T12.md                     |                           |
 | T13    | Sequence diagram            | [PIC]             | [status]   |                      |                            |
 | T14    | Activity diagram            | [PIC]             | [status]   |                      |                            |
 | T15    | State machine diagram       | [PIC]             | [status]   |                      |                            |

@@ -32,7 +32,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 |T19|Blueprint arsitektur|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/463cdfc1062426e6c795a87e2c2e369cb2beba05/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T19.md||
 |T20|Gaya arsitektur terpilih|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/7513c7d85787c545aaad0f547a1b6ee5a781bf83/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T20.md||
 |T21|Pola arsitektur terpilih|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/6b408e01994424b2f7dd6753b85e60bf06c76a58/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T21.md||
-|T22|Pola desain 1: [Strategy]| Amar Farid A Toloa | Selesai || https://github.com/LAM2552/apl-tugas1-kelompok06/blob/a00ca81c9f4a9dcf9a3d54e3f1938e0e991899b5/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T22.md |
+|T22|Pola desain 1: [Strategy]| Amar Farid A Toloa | Selesai ||https://github.com/LAM2552/apl-tugas1-kelompok06/blob/a00ca81c9f4a9dcf9a3d54e3f1938e0e991899b5/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T22.md||
 |T23|Pola desain 2: [nama]|[PIC]|[status]|||
 |T24|Pola desain 3: [nama]|[PIC]|[status]|||
 |T25|4+1 view dan pemetaan cloud|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/ac764d1778a23c3628017c4b70f12a8f4bd5203a/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T25.md||

@@ -34,7 +34,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 |T21|Pola arsitektur terpilih|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/6b408e01994424b2f7dd6753b85e60bf06c76a58/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T21.md||
 |T22|Pola desain 1: Strategy| Amar Farid A Toloa | Selesai |https://github.com/LAM2552/apl-tugas1-kelompok06/blob/a00ca81c9f4a9dcf9a3d54e3f1938e0e991899b5/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T22.md|||
 |T23|Pola desain 2: State| Amar Farid A Toloa| Selesai | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/9ed47b5831f3f941c8ef8c6503210f5ec742ebbb/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T23.md ||
-|T24|Pola desain 3: [nama]|[PIC]|[status]|||
+|T24|Pola desain 3: Adapter| Amar Farid A Toloa| Selesai | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/2450408ddaa19418e691791d99c30ad61058d4bd/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T24.md ||
 |T25|4+1 view dan pemetaan cloud|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/ac764d1778a23c3628017c4b70f12a8f4bd5203a/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T25.md||
 |T26|Evaluasi ATAM dan ADR|[PIC]|[status]|||
 |T27|Matriks pelacakan driver|[PIC]|[status]|||

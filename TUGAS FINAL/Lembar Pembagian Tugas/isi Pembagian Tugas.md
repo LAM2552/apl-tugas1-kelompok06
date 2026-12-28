@@ -37,7 +37,7 @@ Status: **Selesai** = target keluaran tercapai dan ada bukti; **Tunda** = belum 
 |T24|Pola desain 3: Adapter| Amar Farid A Toloa| Selesai | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/2450408ddaa19418e691791d99c30ad61058d4bd/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T24.md ||
 |T25|4+1 view dan pemetaan cloud|Rafsyanjani Effendy|Selesai|https://github.com/LAM2552/apl-tugas1-kelompok06/blob/ac764d1778a23c3628017c4b70f12a8f4bd5203a/TUGAS%20FINAL/Lembar%20Pembagian%20Tugas/T25.md||
 |T26|Evaluasi ATAM dan ADR|[PIC]|[status]|||
-|T27|Matriks pelacakan driver|[PIC]|[status]|||
+|T27|Matriks pelacakan driver| Muhammad Aidil | Selesai | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/III_05_C4_Tugas_Final_Layanan_Beasiswa_Done.pdf||
 |T28|Pengujian aktual skenario QA|[PIC]|[status]|||
 |T29|Repository dan bukti kontribusi|[PIC]|[status]|||
-|T30|Kesimpulan, referensi, finalisasi|[PIC]|[status]|||
+|T30|Kesimpulan, referensi, finalisasi| Muhammad Aidil | Selesai | https://github.com/LAM2552/apl-tugas1-kelompok06/blob/main/TUGAS%20FINAL/III_05_C4_Tugas_Final_Layanan_Beasiswa_Done.pdf ||
